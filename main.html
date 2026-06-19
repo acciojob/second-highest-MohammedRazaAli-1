@@ -10,6 +10,19 @@
 	<script>
 		function secondHighest(arr) {
 			//Write your code here
+	let allEqual = arr.every((val)=> val === arr[0]);
+    let removed_max = arr.filter(val => val !==Math.max(...arr));
+
+    if(arr.length === 1 || arr === 0 ){
+        return("-Infinity")
+    }
+    else if(allEqual === true){
+        return("-Infinity")
+    }
+    else{
+        return(Math.max(...removed_max))
+    }
+
 			
 		}
 
